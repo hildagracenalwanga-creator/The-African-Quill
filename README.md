@@ -1,6 +1,4 @@
-# The African Quill - Where African Voices Connect - Group 5b
-
-A responsive African storytelling platform inspired by Medium.com, built with HTML and CSS. Created as the capstone project for the Frontend Development course at BeTechified.
+# The African Quill - Where African Voices Connect 
 
 ## Project Overview
 
